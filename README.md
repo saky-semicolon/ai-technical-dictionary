@@ -20,6 +20,15 @@ examples, and illustrations.
 - Research and industry-oriented topics
 - Alphabetical index for quick reference
 
+
+## Repository Files
+
+| File | Description |
+|---|---|
+| `AI_Technical_Dictionary.pdf` | Complete dictionary containing all chapters, technical concepts, examples, and illustrations. |
+| `AI_Technical_Dictionary_Cover_and_Contents.pdf` | Cover page and complete table of contents for exploring the dictionary's structure and topics. |
+| `AI_Technical_Dictionary_Alphabetical_Index.pdf` | Alphabetical list of technical terms for quick lookup and reference. |
+
 ## AI Disclosure
 
 This resource was developed using ChatGPT for educational and
