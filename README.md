@@ -20,14 +20,6 @@ examples, and illustrations.
 - Research and industry-oriented topics
 - Alphabetical index for quick reference
 
-## Downloads
-
-| Document | PDF |
-|---|---|
-| Complete Dictionary | [Download](AI_Technical_Dictionary.pdf) |
-| Cover and Contents | [Download](AI_Technical_Dictionary_Cover_and_Contents.pdf) |
-| Alphabetical Index | [Download](AI_Technical_Dictionary_Alphabetical_Index.pdf) |
-
 ## AI Disclosure
 
 This resource was developed using ChatGPT for educational and
